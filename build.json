@@ -1,0 +1,184 @@
+{
+ "articles": {
+  "aipc-001": {
+   "cited": [
+    "llamacpp-quant",
+    "llamacpp-quant",
+    "nv-compare",
+    "nv-compare",
+    "amd-9070xt",
+    "nv-compare",
+    "nv-compare",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "nv-compare",
+    "amd-9070xt",
+    "apple-mini-specs",
+    "ollama-gpu",
+    "ollama-win",
+    "lmstudio-req",
+    "nv-compare"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "nv-rtx5080",
+     "NONE"
+    ],
+    [
+     "nv-rtx5070-family",
+     "NONE"
+    ],
+    [
+     "nv-rtx5060-family",
+     "NONE"
+    ],
+    [
+     "amd-rx9070xt",
+     "NONE"
+    ],
+    [
+     "nv-rtx5090",
+     "NONE"
+    ],
+    [
+     "apple-mac-studio",
+     "NONE"
+    ],
+    [
+     "apple-mac-mini",
+     "NONE"
+    ]
+   ],
+   "path": "a/local-llm-memory-guide/index.html",
+   "sources": [
+    "llamacpp-quant",
+    "nv-compare",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "ollama-gpu",
+    "ollama-win",
+    "lmstudio-req",
+    "amd-9070xt"
+   ],
+   "url_path": "a/local-llm-memory-guide/"
+  },
+  "aipc-002": {
+   "cited": [
+    "nv-compare",
+    "amd-9070xt",
+    "amd-9070",
+    "amd-9060xt",
+    "llamacpp-quant",
+    "ollama-gpu",
+    "nv-5090-ja",
+    "nv-compare",
+    "nv-compare",
+    "nv-compare",
+    "amd-9070xt",
+    "amd-9070",
+    "ollama-gpu",
+    "amd-9060xt"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "nv-rtx5090",
+     "NONE"
+    ],
+    [
+     "nv-rtx5080",
+     "NONE"
+    ],
+    [
+     "nv-rtx5070-family",
+     "NONE"
+    ],
+    [
+     "nv-rtx5060-family",
+     "NONE"
+    ],
+    [
+     "amd-rx9070xt",
+     "NONE"
+    ],
+    [
+     "amd-rx9070",
+     "NONE"
+    ],
+    [
+     "amd-rx9060xt",
+     "NONE"
+    ]
+   ],
+   "path": "a/gpu-vram-16gb-comparison/index.html",
+   "sources": [
+    "nv-compare",
+    "amd-9070xt",
+    "amd-9070",
+    "amd-9060xt",
+    "llamacpp-quant",
+    "ollama-gpu",
+    "nv-5090-ja"
+   ],
+   "url_path": "a/gpu-vram-16gb-comparison/"
+  },
+  "aipc-003": {
+   "cited": [
+    "llamacpp-quant",
+    "nv-compare",
+    "ollama-mac",
+    "lmstudio-req",
+    "apple-mini-specs",
+    "apple-studio-specs"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "nv-rtx5090",
+     "NONE"
+    ],
+    [
+     "apple-mac-mini",
+     "NONE"
+    ],
+    [
+     "apple-mac-studio",
+     "NONE"
+    ]
+   ],
+   "path": "a/run-70b-locally/index.html",
+   "sources": [
+    "llamacpp-quant",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "nv-compare",
+    "ollama-mac",
+    "lmstudio-req"
+   ],
+   "url_path": "a/run-70b-locally/"
+  }
+ },
+ "base_url": "https://yanagi-uchi.github.io/aipc-lab",
+ "build_id": "f971b81082b87765",
+ "env": "PUBLIC",
+ "files": {
+  ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "404.html": "5b03eaa2d2b43862a3937cf61ddce8db091987350501decbe26caeadc534bae9",
+  "a/gpu-vram-16gb-comparison/index.html": "f2b2990d87e478355c67bbf579c2de3bb48d739c9ee11f75cd22690c2a9a5fc9",
+  "a/local-llm-memory-guide/index.html": "3623686934c6b3845b59c3ece40b1ab6b335571cabf210963570e1973fc18b9a",
+  "a/run-70b-locally/index.html": "c0d36507e27d478a3da72228964d508437dffed705c0cc9a0a3f72bf9b187b3a",
+  "about/index.html": "ed9b51f5c197d51c40f413d4e3b78fd635a80e64eae7327771d201a81a928efe",
+  "ad-policy/index.html": "948c3051b93d55174491d648d9ee3ffeea5fe7d202082f3c9f92cefb6ffde24d",
+  "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
+  "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
+  "assets/t.js": "e04827b93c843ccb46b9bf6c55089d62fc489a745f16b7cfa1c0c9b103a07d0c",
+  "changelog/index.html": "5ed324d46ac11ec888a1577cf429ceb366a8a74ec2f61bad4dd4569cad2b6e98",
+  "index.html": "123cca66d3a3d5d11557e635201585a07239261b7bcf914010804b21fbbdd43f",
+  "privacy/index.html": "6b0dd146b1f2ac30fe66bf4856b22cef701e4bab555d25d40aef9660cc1e0801",
+  "robots.txt": "130f95412b2e14051bbe7dd7f80573a92751a560c4af36d10cd8582e72acf47b",
+  "sitemap.xml": "5cd62a056df4fe4a0ba2497aca317bfb3bad108aec7920000bdc767d26f58c3c"
+ },
+ "schema": "affiliate-desk-build/1",
+ "site_id": "aipc"
+}

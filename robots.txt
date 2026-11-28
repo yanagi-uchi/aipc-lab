@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yanagi-uchi.github.io/aipc-lab/sitemap.xml

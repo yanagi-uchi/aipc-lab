@@ -1,0 +1,13 @@
+:root{--bg:#fbfbfa;--fg:#1d1f21;--mut:#5b6168;--line:#dfe2e5;--acc:#1f5fbf;--pr:#9a5b00;--prbg:#fff4e0;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--fg:#e8eaed;--mut:#a3a9b0;--line:#33373c;--acc:#7fb0ff;--pr:#ffc46b;--prbg:#3a2a10;--card:#1c1f23}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 system-ui,-apple-system,"Hiragino Sans","Yu Gothic UI",sans-serif}
+a{color:var(--acc)}header.site,footer.site{border-bottom:1px solid var(--line);padding:12px 16px}footer.site{border-top:1px solid var(--line);border-bottom:0;color:var(--mut);font-size:14px;margin-top:48px}
+header.site a.brand{font-weight:700;text-decoration:none;color:var(--fg);font-size:18px}header.site nav a{margin-left:14px;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:16px}h1{font-size:26px;line-height:1.4}h2{font-size:21px;margin-top:40px;border-left:4px solid var(--acc);padding-left:10px}h3{font-size:18px}
+.pr{background:var(--prbg);color:var(--fg);border:2px solid var(--pr);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:15px}.pr b{color:var(--pr)}
+.method{border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:14px;color:var(--mut);background:var(--card)}
+.meta{color:var(--mut);font-size:14px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--card)}
+.note{border-left:4px solid var(--line);padding:6px 12px;color:var(--mut);margin:12px 0}.prlabel{display:inline-block;margin-left:4px;font-size:12px;font-weight:700;color:var(--pr);border:1px solid var(--pr);border-radius:4px;padding:0 4px}
+.cite a{text-decoration:none}ol.sources{font-size:14px}.toc{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+.cards{list-style:none;padding:0}.cards li{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0;background:var(--card)}.cards a{font-weight:700}
+code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:14px}
