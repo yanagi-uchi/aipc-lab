@@ -160,7 +160,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "d67f9a0b46a9728f",
+ "build_id": "18d5d05d13a23642",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -172,7 +172,7 @@
   "ad-policy/index.html": "e5e4510174e87829946daa472a5ff9f0f063f5e1bcd980c867a2a2910baf2606",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
-  "assets/t.js": "e04827b93c843ccb46b9bf6c55089d62fc489a745f16b7cfa1c0c9b103a07d0c",
+  "assets/t.js": "061c41c4fb90114fcbd529114c2bcef59983f943469de3b18a563f0a90dcf02c",
   "changelog/index.html": "5ed324d46ac11ec888a1577cf429ceb366a8a74ec2f61bad4dd4569cad2b6e98",
   "index.html": "4ef9b7e7427387b95efe7c5317627005178257253f5678067d2ba8298e125afa",
   "privacy/index.html": "6b0dd146b1f2ac30fe66bf4856b22cef701e4bab555d25d40aef9660cc1e0801",

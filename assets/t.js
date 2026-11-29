@@ -6,5 +6,7 @@ var b=JSON.stringify(d);try{if(navigator.sendBeacon&&navigator.sendBeacon(ep,new
 try{fetch(ep,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/plain"}})}catch(e){}}
 send({type:"view"});
 document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a[data-offer]");if(!a)return;
-send({type:"click",offer:a.getAttribute("data-offer"),kind:a.getAttribute("data-kind")})},true);
+var o=a.getAttribute("data-offer"),k=a.getAttribute("data-kind");
+try{if(typeof window.gtag==="function")window.gtag("event","offer_click",{offer_id:o,link_kind:k,link_url:a.href,outbound:true,transport_type:"beacon"})}catch(e){}
+send({type:"click",offer:o,kind:k})},true);
 })();
