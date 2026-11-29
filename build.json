@@ -157,27 +157,97 @@
     "lmstudio-req"
    ],
    "url_path": "a/run-70b-locally/"
+  },
+  "aipc-004": {
+   "cited": [
+    "llamacpp-quant",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "apple-mini-specs",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "nv-compare",
+    "mlx",
+    "llamacpp-build",
+    "mlx-lm",
+    "llamacpp-quant",
+    "llamacpp-quant",
+    "llamacpp-quant",
+    "llamacpp-quant",
+    "nv-compare",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "llamacpp-quant",
+    "apple-mini-specs",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "apple-mini-specs",
+    "mlx-lm",
+    "llamacpp-build",
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "apple-studio-specs",
+    "apple-studio-specs",
+    "nv-compare"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "apple-mac-mini",
+     "NONE"
+    ],
+    [
+     "apple-mac-mini",
+     "NONE"
+    ],
+    [
+     "apple-mac-studio",
+     "NONE"
+    ],
+    [
+     "apple-mac-studio",
+     "NONE"
+    ],
+    [
+     "nv-rtx5090",
+     "NONE"
+    ]
+   ],
+   "path": "a/mac-unified-memory-llm-sizing/index.html",
+   "sources": [
+    "apple-mini-specs",
+    "apple-studio-specs",
+    "llamacpp-quant",
+    "llamacpp-build",
+    "mlx",
+    "mlx-lm",
+    "nv-compare"
+   ],
+   "url_path": "a/mac-unified-memory-llm-sizing/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "18d5d05d13a23642",
+ "build_id": "aefc64773e2bfabf",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "5b03eaa2d2b43862a3937cf61ddce8db091987350501decbe26caeadc534bae9",
   "a/gpu-vram-16gb-comparison/index.html": "f61faee6f966986bf36337db4b3efa71c51a651c2a08ed5823b993bcb58fa7fa",
   "a/local-llm-memory-guide/index.html": "ff8edafe4f376f9ae4e7cd1ebf2d00a130826a8eb373c5970091cf9911220a61",
+  "a/mac-unified-memory-llm-sizing/index.html": "81868a8de7de3d11eb1bf229c600093e97aed7f0d8d497b3aea617369c726c5f",
   "a/run-70b-locally/index.html": "c8302ba0ef4606755eb88d324e1dfe23f5a0d37671550b078f15a5e3d9fc8df9",
   "about/index.html": "ed9b51f5c197d51c40f413d4e3b78fd635a80e64eae7327771d201a81a928efe",
   "ad-policy/index.html": "e5e4510174e87829946daa472a5ff9f0f063f5e1bcd980c867a2a2910baf2606",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
   "assets/t.js": "061c41c4fb90114fcbd529114c2bcef59983f943469de3b18a563f0a90dcf02c",
-  "changelog/index.html": "5ed324d46ac11ec888a1577cf429ceb366a8a74ec2f61bad4dd4569cad2b6e98",
-  "index.html": "4ef9b7e7427387b95efe7c5317627005178257253f5678067d2ba8298e125afa",
+  "changelog/index.html": "1fdf364af9948914e91f6b9bfae994b83929105a777fa1cfc01f7cc1314f41a3",
+  "index.html": "e4ca138420685f5eba66c0dda06f6d435a940e7a5dc2fbd472e74db6b57351d3",
   "privacy/index.html": "6b0dd146b1f2ac30fe66bf4856b22cef701e4bab555d25d40aef9660cc1e0801",
   "robots.txt": "130f95412b2e14051bbe7dd7f80573a92751a560c4af36d10cd8582e72acf47b",
-  "sitemap.xml": "5cd62a056df4fe4a0ba2497aca317bfb3bad108aec7920000bdc767d26f58c3c"
+  "sitemap.xml": "c38aaf195e4073dab783ccd99b1df47cc579b720b1248edd71cc616a588ab388"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "aipc"
