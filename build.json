@@ -109,6 +109,22 @@
     [
      "amd-rx9060xt",
      "NONE"
+    ],
+    [
+     "mdl-geforce-pc",
+     "APPROVED"
+    ],
+    [
+     "mdl-radeon-pc",
+     "APPROVED"
+    ],
+    [
+     "frontier-bto-sale",
+     "APPROVED"
+    ],
+    [
+     "oz-gaming-pc",
+     "APPROVED"
     ]
    ],
    "path": "a/gpu-vram-16gb-comparison/index.html",
@@ -145,6 +161,22 @@
     [
      "apple-mac-studio",
      "NONE"
+    ],
+    [
+     "mdl-geforce-pc",
+     "APPROVED"
+    ],
+    [
+     "mdl-radeon-pc",
+     "APPROVED"
+    ],
+    [
+     "frontier-bto-sale",
+     "APPROVED"
+    ],
+    [
+     "oz-gaming-pc",
+     "APPROVED"
     ]
    ],
    "path": "a/run-70b-locally/index.html",
@@ -313,26 +345,26 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "67f21cd6a4758285",
+ "build_id": "c2abff672c18a941",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "857135e86aa94fc389f46be8f22d1b8b97b97e48666218d2007c55794911f9c4",
-  "a/gpu-vram-16gb-comparison/index.html": "813acf4d87efb37bdc8f1e523eba370dd4d7f31672bf3158bc828cc792f65f4d",
+  "a/gpu-vram-16gb-comparison/index.html": "8817cb2ad46461ca4e1707479a72746dfcf295947c4e1e122f8f07de93ab42e2",
   "a/local-llm-memory-guide/index.html": "72ca697057723884270acee5ebc93ffec3254d8ff0ad973f3f7efbc47cd3478c",
   "a/mac-unified-memory-llm-sizing/index.html": "59edb77a1f2209c5b42775891c70c64161e75f06007f7b9bf4a0d8b8daa97f9e",
-  "a/run-70b-locally/index.html": "7fc05aa1c024826f516055d321a6afcadf3dba1f5d99aa43fd130a98a9e2e5af",
+  "a/run-70b-locally/index.html": "ed504c2f4f881200bc1f3078d9adce3826a191cd9771206f23261401c33479f9",
   "a/vram-8gb-12gb-local-llm-sizing/index.html": "baf35d1d9c76b6a26d89df23bf7b70785666274c317dedb09a59f6004acc29e6",
   "about/index.html": "5d8029444ca3d57745caea7096c080588af3a443be18dc94c58f5610d58317bb",
-  "ad-policy/index.html": "a52b78b9a42284d4996cf4c8e41d90e3038296403652a23abfc10d5fdd9e23d6",
+  "ad-policy/index.html": "9a8688b41bdf9df461d8422a0808f634eb1a560a094ae6c9f1031e99d108e2ea",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
   "assets/t.js": "061c41c4fb90114fcbd529114c2bcef59983f943469de3b18a563f0a90dcf02c",
-  "changelog/index.html": "363dfc2e14c23e44adcd58b786b2347c9ef8bb9ad3eb409d5b68ff06c28b682f",
-  "index.html": "3ec5b970b526b65a7231407849ceb14bc912b400e9b7a8b9071295579d98277b",
+  "changelog/index.html": "3971b87ea6352c7c1e1951da2d799247190ba101baf3d16943aac084fd67cec6",
+  "index.html": "fc9d88281f4ae9a02c7811d132df82b4fcece0abd5ba80897f05e2fa8bbb8a87",
   "privacy/index.html": "909a20f8863b4c90f216c8430fceb910fc706c10bf35f10085e50348123da3fa",
   "robots.txt": "130f95412b2e14051bbe7dd7f80573a92751a560c4af36d10cd8582e72acf47b",
-  "sitemap.xml": "8a4a42c57c398c8f1a7d59a9757eab7b4a777cfe14b0a96ad099fef128067cba"
+  "sitemap.xml": "de0e7f5f106e0799a0b5d734d8f32c16f14697552f0e639951a925802b3debe8"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "aipc"
