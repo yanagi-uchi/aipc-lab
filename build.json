@@ -345,7 +345,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "f77f0ce098fbcb64",
+ "build_id": "7ee3ef01a5a5b81d",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -359,7 +359,7 @@
   "ad-policy/index.html": "45dba5c57955d039b63204818db5572464f3f33401a744b95afcf6acd8290716",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "b49885ae354b1ae546b2a2915e28e02f0af01f4b2ad35af4587c90740f9f876a",
-  "assets/t.js": "5130daffccc7f84a91118910efb4c5afa31111276859fe9e5a37981cd0f9a2d0",
+  "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
   "assets/tools/vram-calculator.js": "e68c55e4874da70bd537736b7a8d99d8926052b3d87d71ac213be5da772466d0",
   "changelog/index.html": "fcb5818530be4932ae1a64337e48391a26450a9be0494ba044ee606fe7aaf1bf",
   "index.html": "b75af934136b895140d52ef50c5c1fe19759f79588ee2c59e23d7e6d88ec8fab",
@@ -368,6 +368,7 @@
   "sitemap.xml": "0b7515faf9187aa36027eb82580fbdd186906fad67ac65662cf5ebbbc05322d2",
   "tools/vram-calculator/index.html": "96b04a9075a00c726bfccc1cc47d3d1c0a1b6aef5eb84030288b2d678e63da8c"
  },
+ "prices": null,
  "schema": "affiliate-desk-build/1",
  "site_id": "aipc",
  "tools": [

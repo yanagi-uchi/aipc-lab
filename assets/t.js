@@ -9,4 +9,7 @@ document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.targe
 var o=a.getAttribute("data-offer"),k=a.getAttribute("data-kind");
 try{if(typeof window.gtag==="function")window.gtag("event","offer_click",{offer_id:o,link_kind:k,link_url:a.href,outbound:true,transport_type:"beacon"})}catch(e){}
 send({type:"click",offer:o,kind:k})},true);
+try{var d=new Date(),t=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);
+document.querySelectorAll(".price[data-until]").forEach(function(el){if(t>el.getAttribute("data-until")){var m=el.getAttribute("data-hidden");
+if(el.tagName==="TR"){var c=el.cells;for(var i=c.length-1;i>1;i--)el.deleteCell(i);c[1].colSpan=6;c[1].textContent=m}else{el.textContent=m}}})}catch(e){}
 })();
