@@ -345,27 +345,32 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "a4680f78dd8884f7",
+ "build_id": "f77f0ce098fbcb64",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "226cea4820cf224f120dde56de2cbee8667c879c3ba26026710bc74bf8a40633",
-  "a/gpu-vram-16gb-comparison/index.html": "2ea20e73cc93a34e84e6223701740b155eb185c456550e499f36e1f53d1891ce",
-  "a/local-llm-memory-guide/index.html": "a7a06568027ebeaa9a2a2e13ccf4a0bd3b8d918575d24cc960d5cea28b41ff89",
-  "a/mac-unified-memory-llm-sizing/index.html": "3a1ccd2a5bb85fc0be5162fe8b1de57ce056a251be7291e7ce44875454e1e35e",
-  "a/run-70b-locally/index.html": "f86c97e82f5c520da0fa656aa060c5ae76514a89ea2a9559aafa10d60c88a027",
-  "a/vram-8gb-12gb-local-llm-sizing/index.html": "6857c5e5307543ac9bea29797d54a8f575c562c39358d8e688f001465bab7db7",
+  "a/gpu-vram-16gb-comparison/index.html": "f1ae688db54a58f6f85393228a5fa17c42a7f87f1d0fb6c06c5ed4dec2c9c887",
+  "a/local-llm-memory-guide/index.html": "d802c32bf56d267b9ff52bcaba1c780d5ae6c4dfb453c9b55a136e11d74c5e50",
+  "a/mac-unified-memory-llm-sizing/index.html": "9775790d45a6d0f2d40aa3aa738c3e96e31901bdc125c79592465431ce579381",
+  "a/run-70b-locally/index.html": "a5ee7629a8ba068e565b5a02335090448445239b225e8c592c86cbdd52d4280a",
+  "a/vram-8gb-12gb-local-llm-sizing/index.html": "14623708c8722249279170ae89eac9693af751121d0df46de7366d734a51b858",
   "about/index.html": "0351c741f0ebd7b169c106ba29142708b75649b4a9795260c591abdeddc92efa",
   "ad-policy/index.html": "45dba5c57955d039b63204818db5572464f3f33401a744b95afcf6acd8290716",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/style.css": "cf42405aca410a6eaa08666431611d7fd047184049bc4dab7f512a017d9791d0",
+  "assets/style.css": "b49885ae354b1ae546b2a2915e28e02f0af01f4b2ad35af4587c90740f9f876a",
   "assets/t.js": "5130daffccc7f84a91118910efb4c5afa31111276859fe9e5a37981cd0f9a2d0",
+  "assets/tools/vram-calculator.js": "e68c55e4874da70bd537736b7a8d99d8926052b3d87d71ac213be5da772466d0",
   "changelog/index.html": "fcb5818530be4932ae1a64337e48391a26450a9be0494ba044ee606fe7aaf1bf",
-  "index.html": "b126611c9068b98e3431b1eae0731dab4e1d822c8ad128d59f63da818ef8f493",
+  "index.html": "b75af934136b895140d52ef50c5c1fe19759f79588ee2c59e23d7e6d88ec8fab",
   "privacy/index.html": "469c9b3d39b28af911d27d0488522c2a95f9db83e95c3307817566c08677e13c",
   "robots.txt": "130f95412b2e14051bbe7dd7f80573a92751a560c4af36d10cd8582e72acf47b",
-  "sitemap.xml": "de0e7f5f106e0799a0b5d734d8f32c16f14697552f0e639951a925802b3debe8"
+  "sitemap.xml": "0b7515faf9187aa36027eb82580fbdd186906fad67ac65662cf5ebbbc05322d2",
+  "tools/vram-calculator/index.html": "96b04a9075a00c726bfccc1cc47d3d1c0a1b6aef5eb84030288b2d678e63da8c"
  },
  "schema": "affiliate-desk-build/1",
- "site_id": "aipc"
+ "site_id": "aipc",
+ "tools": [
+  "tools/vram-calculator/index.html"
+ ]
 }

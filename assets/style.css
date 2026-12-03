@@ -11,3 +11,8 @@ main{max-width:760px;margin:0 auto;padding:16px}h1{font-size:26px;line-height:1.
 .cite a{text-decoration:none}ol.sources{font-size:14px}.toc{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
 .cards{list-style:none;padding:0}.cards li{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0;background:var(--card)}.cards a{font-weight:700}
 code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:14px}
+
+.tool{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:16px 0}
+.tool label{display:block;margin:8px 0 4px;font-weight:600}.tool input,.tool select{font-size:16px;padding:6px;max-width:100%}
+.tool table input{width:6.5em}.tool .out{font-size:1.15em;margin-top:12px;padding:12px;background:#f1f6ff;border-radius:6px}
+.tool .warn{color:#9a1b1b}.tool button{font-size:15px;padding:6px 10px;margin:6px 6px 0 0}

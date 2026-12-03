@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ローカルLLMのVRAM計算機｜ローカルAI PCラボ</title><meta name="description" content="モデルの大きさ（パラメータ数）・量子化・会話の長さ（コンテキスト）から、重みとKVキャッシュに必要なメモリを計算し、GPUのVRAMに入るかを判定します。計算はブラウザ内だけで行います。"><link rel="canonical" href="https://yanagi-uchi.github.io/aipc-lab/tools/vram-calculator/">
+<meta property="og:title" content="ローカルLLMのVRAM計算機｜ローカルAI PCラボ"><meta property="og:description" content="モデルの大きさ（パラメータ数）・量子化・会話の長さ（コンテキスト）から、重みとKVキャッシュに必要なメモリを計算し、GPUのVRAMに入るかを判定します。計算はブラウザ内だけで行います。">
+<meta property="og:type" content="article"><meta property="og:url" content="https://yanagi-uchi.github.io/aipc-lab/tools/vram-calculator/"><meta property="og:site_name" content="ローカルAI PCラボ">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F1720'/%3E%3Crect x='7' y='9' width='18' height='12' rx='2' fill='%234FC3A1'/%3E%3Crect x='12' y='23' width='8' height='2' fill='%234FC3A1'/%3E%3C/svg%3E"><link rel="stylesheet" href="../../assets/style.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ローカルLLMのVRAM計算機", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "isAccessibleForFree": true, "description": "モデルの大きさ（パラメータ数）・量子化・会話の長さ（コンテキスト）から、重みとKVキャッシュに必要なメモリを計算し、GPUのVRAMに入るかを判定します。計算はブラウザ内だけで行います。", "inLanguage": "ja", "url": "https://yanagi-uchi.github.io/aipc-lab/tools/vram-calculator/"}</script><meta name="google-site-verification" content="yjyZIme_S6aoeSLRbw1tAzNI245I4m8MOTmWy3yw7vY"><script async src="https://www.googletagmanager.com/gtag/js?id=G-MH8SGQ3P8M"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());(function(){var p={};try{var s=new URLSearchParams(location.search).get("src");if(s){p.campaign_source=s;p.campaign_medium="social";p.campaign_name="afd_share"}}catch(e){}gtag("config","G-MH8SGQ3P8M",p)})();</script></head>
+<body><header class="site"><a class="brand" href="../../">ローカルAI PCラボ</a><nav><a href="../../about/">運営者情報</a><a href="../../ad-policy/">広告について</a><a href="../../changelog/">更新履歴</a></nav></header>
+<main>
+<h1>ローカルLLMのVRAM計算機</h1><div class="pr" role="note"><b>【PR】</b>当サイトはアフィリエイト広告による収益化を目的に運営しています。ただし現時点で、このページの商品リンクはすべてメーカー公式ページへの通常リンクで、運営者に報酬は発生しません。提携リンクに差し替えるときは、この表示とリンク横の「PR」表示を更新します。</div><div class="method"><b>このツールについて</b>：計算はお使いのブラウザの中だけで行い、入力した値はどこにも送信しません。結果は公式資料の値と式による<b>計算値</b>で、実機での測定値ではありません。</div><p>モデルの大きさ・量子化・会話の長さを選ぶと、ローカルLLMの重みとKVキャッシュに必要なメモリを計算し、GPUのVRAMに入るかを判定します。量子化ごとの一覧も出すので、手持ちのVRAMでどこまで入るかを一度に比べられます。</p>
+<div class="tool" id="calc">
+ <label for="model">モデル（公式の config の値を入れます）</label>
+ <select id="model"></select>
+ <label for="params">パラメータ数（B＝10億）</label>
+ <input id="params" type="number" min="0.1" step="0.01" inputmode="decimal">
+ <label for="layers">層の数（num_hidden_layers）</label>
+ <input id="layers" type="number" min="1" step="1" inputmode="numeric">
+ <label for="kvh">KVヘッドの数（num_key_value_heads）</label>
+ <input id="kvh" type="number" min="1" step="1" inputmode="numeric">
+ <label for="hd">ヘッドの次元（head_dim）</label>
+ <input id="hd" type="number" min="1" step="1" inputmode="numeric">
+ <label for="quant">重みの量子化</label>
+ <select id="quant"></select>
+ <label for="ctx">会話の長さ（コンテキスト、トークン）</label>
+ <select id="ctx"><option>2048</option><option selected>8192</option><option>4096</option><option>16384</option><option>32768</option></select>
+ <label for="kvq">KVキャッシュの形式</label>
+ <select id="kvq"><option value="2" selected>f16（標準）</option><option value="1">q8_0（約1/2）</option><option value="0.5">q4_0（約1/4）</option></select>
+ <label for="vram">GPUのVRAM（GB）</label>
+ <select id="vram"><option>8</option><option selected>12</option><option>16</option><option>24</option><option>32</option></select>
+ <label for="reserve">VRAMから差し引く分（GB、表示・ドライバー等の見込み）</label>
+ <input id="reserve" type="number" min="0" step="0.1" value="1.0" inputmode="decimal">
+ <div class="out" id="out" aria-live="polite"></div>
+ <table><thead><tr><th>量子化</th><th>重み（GB）</th><th>重み＋KV（GB）</th><th>判定</th><th>入る会話の長さの上限</th></tr></thead><tbody id="table"></tbody></table>
+</div>
+
+<h2 id="formula">計算式</h2>
+<ul>
+ <li>重み（GB）＝ パラメータ数（B）× bits/weight ÷ 8。bits/weight は llama.cpp の量子化の資料の値です<a href="#src-llamacpp-quant">[出典]</a>。</li>
+ <li>1トークンあたりのKVキャッシュ（バイト）＝ 2 × 層の数 × KVヘッドの数 × head_dim × 1要素のバイト数（f16 は 2）。層・ヘッドの値は各モデルの公式の config・モデルカードの値です（Qwen2.5-7B は config に head_dim がないため hidden_size 3584 ÷ アテンションヘッド 28 ＝ 128）<a href="#src-qwen25-7b-config">[出典]</a><a href="#src-qwen3-8b-config">[出典]</a><a href="#src-mistral-nemo">[出典]</a><a href="#src-qwen3-14b-config">[出典]</a>。</li>
+ <li>KVキャッシュ全体（GB）＝ 1トークンあたり × 会話の長さ ÷ 10<sup>9</sup>。q8_0・q4_0 は Ollama の資料の「約1/2」「約1/4」を 0.5・0.25 倍として計算します<a href="#src-ollama-faq">[出典]</a>。</li>
+ <li>使えるVRAM ＝ VRAM − 差し引く分。判定は残りが 0.5GB 以上で「○」、0〜0.5GB で「△（境目付近）」、足りなければ「×」。</li>
+ <li>計算は丸める前の値で行い、表示だけ小数第1位に丸めます。</li>
+</ul>
+
+<h2 id="assumptions">前提</h2>
+<ul>
+ <li>重みとKVキャッシュをすべてGPUに置く場合の計算です。一部の層をCPU側に置く場合は、この計算より少ないVRAMでも動きます。</li>
+ <li>VRAMの容量はGPUの仕様の値です<a href="#src-nv-compare">[出典]</a>。差し引く分 1.0GB は、表示用のメモリや GB と GiB の違いを見込んだ当サイトの仮定で、環境によって変わります。</li>
+ <li>計算の作業用メモリ（計算途中のバッファ）は、実行するソフトと設定で変わるため含めていません。残り 0.5GB を「○」の目安にしているのはこのためです（当サイトの仮定）。</li>
+</ul>
+
+<h2 id="limits">計算の限界</h2>
+<ul>
+ <li>結果は理論上の計算値で、実機での測定値ではありません。実際の使用量はソフト（llama.cpp・Ollama 等）・版・設定で変わります。</li>
+ <li>bits/weight は llama.cpp の資料に載っている値で、モデルによって実際のファイルの大きさは少しずれます。</li>
+ <li>速度（1秒あたりのトークン数）はこの計算機では出しません。</li>
+</ul>
+<p>考え方と GPU 別の判定表は、記事「<a href="../../a/vram-8gb-12gb-local-llm-sizing/">VRAM 8GB・12GBで動くローカルLLMの大きさ</a>」にまとめています。</p>
+<h2 id="sources">出典</h2><ol class="sources"><li id="src-llamacpp-quant"><a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md" rel="noopener">llama.cpp tools/quantize README（量子化ごとの bits/weight）</a>（確認日 2026-12-04）</li><li id="src-ollama-faq"><a href="https://docs.ollama.com/faq" rel="noopener">Ollama FAQ（KVキャッシュの量子化）</a>（確認日 2026-12-04）</li><li id="src-qwen25-7b-config"><a href="https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/blob/main/config.json" rel="noopener">Qwen/Qwen2.5-7B-Instruct config.json</a>（確認日 2026-12-04）</li><li id="src-qwen3-8b-config"><a href="https://huggingface.co/Qwen/Qwen3-8B/blob/main/config.json" rel="noopener">Qwen/Qwen3-8B config.json</a>（確認日 2026-12-04）</li><li id="src-mistral-nemo"><a href="https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407" rel="noopener">mistralai/Mistral-Nemo-Instruct-2407 モデルカード</a>（確認日 2026-12-04）</li><li id="src-qwen3-14b-config"><a href="https://huggingface.co/Qwen/Qwen3-14B/blob/main/config.json" rel="noopener">Qwen/Qwen3-14B config.json</a>（確認日 2026-12-04）</li><li id="src-nv-compare"><a href="https://www.nvidia.com/en-us/geforce/graphics-cards/compare/" rel="noopener">NVIDIA GeForce グラフィックスカード比較（VRAM容量）</a>（確認日 2026-12-04）</li></ol><p class="meta">公開 2026-12-04・更新 2026-12-04</p><script src="../../assets/tools/vram-calculator.js"></script>
+</main>
+<footer class="site"><div>ローカルAI PCラボ — ローカルLLMを動かすPC・GPUを公式仕様から計算して比べる</div>
+<div>当サイトはアフィリエイトプログラムによる収益化を目的に運営しています（<a href="../../ad-policy/">広告・PR表記について</a>）。</div>
+<div><a href="../../privacy/">プライバシー・計測について</a> / <a href="../../about/">運営者情報・お問い合わせ</a></div></footer>
+<script src="../../assets/config.js"></script><script src="../../assets/t.js"></script>
+</body></html>
