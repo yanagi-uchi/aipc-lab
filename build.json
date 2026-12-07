@@ -48,6 +48,22 @@
     [
      "apple-mac-mini",
      "NONE"
+    ],
+    [
+     "mdl-geforce-pc",
+     "APPROVED"
+    ],
+    [
+     "mdl-radeon-pc",
+     "APPROVED"
+    ],
+    [
+     "frontier-bto-sale",
+     "APPROVED"
+    ],
+    [
+     "oz-gaming-pc",
+     "APPROVED"
     ]
    ],
    "path": "a/local-llm-memory-guide/index.html",
@@ -302,7 +318,9 @@
     "nv-compare",
     "nv-5070-ja",
     "amd-9060xt-news",
-    "ollama-gpu"
+    "ollama-gpu",
+    "nv-5060-ja",
+    "nv-5070-ja"
    ],
    "links": [],
    "offers": [
@@ -321,6 +339,22 @@
     [
      "amd-rx9060xt",
      "NONE"
+    ],
+    [
+     "mdl-geforce-pc",
+     "APPROVED"
+    ],
+    [
+     "mdl-radeon-pc",
+     "APPROVED"
+    ],
+    [
+     "frontier-bto-sale",
+     "APPROVED"
+    ],
+    [
+     "oz-gaming-pc",
+     "APPROVED"
     ]
    ],
    "path": "a/vram-8gb-12gb-local-llm-sizing/index.html",
@@ -345,27 +379,27 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "494d0d5f7b55d3ec",
+ "build_id": "e1369c190b256a51",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "24e3acf3320e0f9e1917a18240a927675952e0afc9d41866a0cb2c074b20fcc0",
-  "a/gpu-vram-16gb-comparison/index.html": "c9208815bdaea30ce57bbf0d13564a09c55518bd0de921041365e5440de8faf0",
-  "a/local-llm-memory-guide/index.html": "6dd47365c1817b89a0b467fdbf9b71d284a5ad5410c0eff29c0ab0ef4bb70a71",
-  "a/mac-unified-memory-llm-sizing/index.html": "21be104c9430ec234b39116dfac9bfeeede9de39dedef74753ccb43630a505d1",
-  "a/run-70b-locally/index.html": "5f1508512f3040d2debf69439ce2195fc0d6ba6a742e16d41a52d1b2d3a0bf60",
-  "a/vram-8gb-12gb-local-llm-sizing/index.html": "b16e5e8b57429c5335ada809b79adbc69a9ca9aa3a3441628d27f8cb0b4a844a",
+  "a/gpu-vram-16gb-comparison/index.html": "4c2461ef639dac0587ebf84ab184cc578a8f7ecd2fb5a7d61a0f804d58ed0a1a",
+  "a/local-llm-memory-guide/index.html": "0703f228714e433309dad3f51a89edef46c4f69b4ceb9962898392b3411b8744",
+  "a/mac-unified-memory-llm-sizing/index.html": "e31dbbca3ab7c96f31f249109079268aabccce78b1257e5c870cade7521e68bd",
+  "a/run-70b-locally/index.html": "5f70b3110eaa7642e6c59b657c3b2f23782743342e3b9d882e222b17539c2e12",
+  "a/vram-8gb-12gb-local-llm-sizing/index.html": "d985582f1a29b5b30f1dd5847043a1c12104b9b234879275d924410d9ad0249a",
   "about/index.html": "0dcf013992ab8e29ba554c962b98b6de52e5c8a887f99f99c9e5e5eb3575214f",
   "ad-policy/index.html": "5385c7d6698809b79704b6e6e2db2db16f517cc3681c3e24979f51ca3a1c6919",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/style.css": "b49885ae354b1ae546b2a2915e28e02f0af01f4b2ad35af4587c90740f9f876a",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
   "assets/tools/vram-calculator.js": "e68c55e4874da70bd537736b7a8d99d8926052b3d87d71ac213be5da772466d0",
-  "changelog/index.html": "5d30f56265ee3f712170d7fe171189dcd5e3c294a5652dffbf4320fb65163f90",
-  "index.html": "a843992d6100d13538bbf17a48e9c5a61518af2b14938c77cb71bc900310ebc2",
+  "changelog/index.html": "c6e4df0ee542120dab6a7b28d8d91a1d2c030cd8eabedac5486367a48cd790ea",
+  "index.html": "df48b76669d83525665c5f06a8a955291474a3484048bd537eac904c440a7365",
   "privacy/index.html": "940e7f46d0174858e812413eddc83524757596101c7a705324e915b8eb67e66e",
   "robots.txt": "130f95412b2e14051bbe7dd7f80573a92751a560c4af36d10cd8582e72acf47b",
-  "sitemap.xml": "0b7515faf9187aa36027eb82580fbdd186906fad67ac65662cf5ebbbc05322d2",
+  "sitemap.xml": "33a856097a91d752cc6ed9ccffc8425f3ad5e26b0a0fb8813b73289d2279b114",
   "tools/vram-calculator/index.html": "1a6e10d1c00395dc9b991095fc6ac8bec8247faad17125a7be4ab19c44874acf"
  },
  "prices": null,
