@@ -261,6 +261,10 @@
     [
      "nv-rtx5090",
      "NONE"
+    ],
+    [
+     "frontier-bto-sale",
+     "APPROVED"
     ]
    ],
    "path": "a/mac-unified-memory-llm-sizing/index.html",
@@ -465,7 +469,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "5b1a3238bb37af0e",
+ "build_id": "5bab98aaa1ac090b",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -473,8 +477,8 @@
   "a/context-length-kv-cache-memory/index.html": "01fd2792447c56596b4452840f833ef77d51942024e00ef5762cdef480e4f35e",
   "a/gpu-vram-16gb-comparison/index.html": "bcad91e0bc7ffc5a3f322ecf21fb17f25bb3262acd50be83aa4482bcc3a9424e",
   "a/local-llm-memory-guide/index.html": "776fd88652bd7bb54202928554efa6dc7a8cd11f0cb7d6052535c93612c6ae50",
-  "a/mac-unified-memory-llm-sizing/index.html": "71822eaa1fa2fffa2c6a9b95e957d5990778fb1aa4dbdb368010c193c58f65cf",
-  "a/run-70b-locally/index.html": "3b39a18b3f6e67ee349706e9d7d93f66492e19093e9a7e02257595fcb31cd2a6",
+  "a/mac-unified-memory-llm-sizing/index.html": "30445f313008279ca764b561c615da7e6e8f06af28a597feea8e98bd05ecaa08",
+  "a/run-70b-locally/index.html": "b9c30585e413e1dc040723a69706db3a3c3ecac92596d70a6e1ca6ef931f5b41",
   "a/vram-8gb-12gb-local-llm-sizing/index.html": "7549704888111ef51fccfe5d417a270ba7e7f5e1a124f271415543a25f2a424c",
   "about/index.html": "0dcf013992ab8e29ba554c962b98b6de52e5c8a887f99f99c9e5e5eb3575214f",
   "ad-policy/index.html": "5385c7d6698809b79704b6e6e2db2db16f517cc3681c3e24979f51ca3a1c6919",
@@ -482,11 +486,11 @@
   "assets/style.css": "b49885ae354b1ae546b2a2915e28e02f0af01f4b2ad35af4587c90740f9f876a",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/vram-calculator.js": "e68c55e4874da70bd537736b7a8d99d8926052b3d87d71ac213be5da772466d0",
-  "changelog/index.html": "797429946c7b87fbe2e6ab99dad2719b3073995d5305717c25ed867021aa6aee",
-  "index.html": "f6aaa86d6839bf87796d0faf3f1a9c59e18cb7601f386fc525bb62b2bf3eec5a",
+  "changelog/index.html": "ccf0a4625471574b55dfd30f0121b663104991272419722c2011462a3a4dce8f",
+  "index.html": "0073917216fb3a2fa949cb1b965a92829f1df7a8928c8064020aa6681b54b717",
   "privacy/index.html": "940e7f46d0174858e812413eddc83524757596101c7a705324e915b8eb67e66e",
   "robots.txt": "130f95412b2e14051bbe7dd7f80573a92751a560c4af36d10cd8582e72acf47b",
-  "sitemap.xml": "62c0afbcbc1b93d3bec282d4cd84e4121ff17ac9ef7044fa9f3ab09f58074933",
+  "sitemap.xml": "c825024b35aa39dc3b0bf3f664da0e52e113913104d6e72768647067602046c6",
   "tools/vram-calculator/index.html": "1a6e10d1c00395dc9b991095fc6ac8bec8247faad17125a7be4ab19c44874acf"
  },
  "prices": null,
