@@ -798,7 +798,8 @@
     "nv-compare",
     "amd-9070-ir",
     "nv-compare",
-    "nv-compare"
+    "nv-compare",
+    "sycom-custom"
    ],
    "links": [],
    "offers": [
@@ -837,10 +838,15 @@
     [
      "oz-gaming-pc",
      "APPROVED"
+    ],
+    [
+     "sycom-bto",
+     "APPROVED"
     ]
    ],
    "path": "a/gpu-power-psu-wattage-local-llm/index.html",
    "sources": [
+    "sycom-custom",
     "nv-compare",
     "nv-5080-ja",
     "nv-5090-ja",
@@ -859,13 +865,13 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "4aac20b77c8fcf61",
+ "build_id": "6d99c1bd35cf5cde",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "24e3acf3320e0f9e1917a18240a927675952e0afc9d41866a0cb2c074b20fcc0",
   "a/context-length-kv-cache-memory/index.html": "668600ed0e5c54b21c933203492094c1f4f6e35fb758d34af25ae33913195e10",
-  "a/gpu-power-psu-wattage-local-llm/index.html": "9ff72da4db180b1661003688559df4e632fe6fe2a2f7da0daaadb0900d365cdb",
+  "a/gpu-power-psu-wattage-local-llm/index.html": "13133e3f7fab8052374cb1c897a8b6b714ad55b0807c31b728e174c6c4388b40",
   "a/gpu-vram-16gb-comparison/index.html": "8d6a332edbbfa299b5fd42e8bcece0a1cf2416cb3c1349eaac66af6c55f53b5e",
   "a/local-llm-memory-guide/index.html": "c19d81612a512db3d71de6cf45144c363bd40a63a10d13fd818d517489bf2bf3",
   "a/mac-unified-memory-llm-sizing/index.html": "b9cb7047cc74c047656238a8833e6e3fe01c543c8c1c164b3e1ebc59aeebaab4",
