@@ -11,7 +11,7 @@ main{max-width:760px;margin:0 auto;padding:16px}h1{font-size:26px;line-height:1.
 .cite a{text-decoration:none}ol.sources{font-size:14px}.toc{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
 .cards{list-style:none;padding:0}.cards li{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0;background:var(--card)}.cards a{font-weight:700}
 code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:14px}
-article p,article li{overflow-wrap:anywhere}.qa{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;padding:8px 14px;margin:12px 0;background:var(--card)}.qa p{margin:6px 0}.qa a{font-weight:700}.tablewrap p,.tablewrap li{overflow-wrap:normal}
+article p,article li{overflow-wrap:anywhere}.pcard{border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:12px 0;background:var(--card)}.pcard p{margin:6px 0}.pcard .shops{list-style:none;padding:0;margin:6px 0}.pcard .shops li{margin:4px 0}.prlabel{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-left:6px}.qa{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;padding:8px 14px;margin:12px 0;background:var(--card)}.qa p{margin:6px 0}.qa a{font-weight:700}.tablewrap p,.tablewrap li{overflow-wrap:normal}
 
 .tool{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:16px 0}
 .tool label{display:block;margin:8px 0 4px;font-weight:600}.tool input,.tool select{font-size:16px;padding:6px;max-width:100%}

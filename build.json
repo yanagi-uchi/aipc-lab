@@ -1016,7 +1016,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "8ac2c3ef1b72ae69",
+ "build_id": "e9c7fc0a3fa15034",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -1033,9 +1033,9 @@
   "about/index.html": "0dcf013992ab8e29ba554c962b98b6de52e5c8a887f99f99c9e5e5eb3575214f",
   "ad-policy/index.html": "aade3ced7f0d1d085e3f0ff464c37a9030ae98e897243dfaa76b40623ab57d30",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/style.css": "5780582962b49e16a0469245acb255eb483b0a8e2e2a4e87dff90c3c5373135b",
-  "assets/t.js": "44129bf950c13b764e6a06b8af228e9916c7dbf59b4f7bf95144af752b2002b6",
-  "assets/tools/vram-calculator.js": "d7869f3410a1dfc3eeafe11d55cd9c683862699d43c29a5fa621bde4b52c0c78",
+  "assets/style.css": "45f0a24744fe087ccee0333f2a08b584b70ab6ad3d41b4c449f21020a81e4b69",
+  "assets/t.js": "bbb9b3dc1ad91f5e94719cbbaad4611cd262d2873c26f0f8d92309b2689b3f23",
+  "assets/tools/vram-calculator.js": "489d50237ed326a78ddd95f9b85a04e0dc3118ed11d6a59c626f11cdc0ebf2c0",
   "changelog/index.html": "5c3ccbbca422d42a9693fa28a3b99c0ce5b732fa7d2c0cfcbf129aa2c80fd782",
   "index.html": "b45bb5dbc8aa00711c7fd9b2764fd96ace79963f238f0c817a260364bdbfdb97",
   "privacy/index.html": "940e7f46d0174858e812413eddc83524757596101c7a705324e915b8eb67e66e",

@@ -25,11 +25,11 @@
     var P = v("params"), L = v("layers"), H = v("kvh"), D = v("hd"), ctx = v("ctx"), kb = v("kvq"), usable = v("vram") - v("reserve");
     var out = $("out"), tb = $("table");
     tb.innerHTML = "";
-    if (!(P > 0 && L > 0 && H > 0 && D > 0)) { out.textContent = "パラメータ数・層・KVヘッド・head_dim を入れてください。"; showNext(NaN, false); return; }
+    if (!(P > 0 && L > 0 && H > 0 && D > 0)) { out.setAttribute("data-valid", "0"); out.textContent = "パラメータ数・層・KVヘッド・head_dim を入れてください。"; showNext(NaN, false); return; }
     var perTok = 2 * L * H * D * kb, kv = perTok * ctx / 1e9;
     var bpw = QUANTS[parseInt(q.value, 10)][1], w = P * bpw / 8, need = w + kv, rest = usable - need;
     var maxCtx = (usable - w) * 1e9 / perTok;
-    out.innerHTML = "重み：<b>" + r1(w) + " GB</b>（" + P + "B × " + bpw + " ÷ 8、計算値）<br>" +
+    out.setAttribute("data-valid", "1"); out.innerHTML = "重み：<b>" + r1(w) + " GB</b>（" + P + "B × " + bpw + " ÷ 8、計算値）<br>" +
       "KVキャッシュ：<b>" + r1(kv) + " GB</b>（1トークンあたり " + Math.round(perTok).toLocaleString() + " バイト × " + ctx + "、計算値）<br>" +
       "合計：<b>" + r1(need) + " GB</b> ／ 使えるVRAM " + r1(usable) + " GB → 判定 <b>" + judge(rest) + "</b>（残り " + r1(rest) + " GB、計算値）<br>" +
       "この量子化で入る会話の長さの上限：" + (maxCtx > 0 ? "約 " + Math.floor(maxCtx).toLocaleString() + " トークン（計算値）" : "重みだけで入りません");
