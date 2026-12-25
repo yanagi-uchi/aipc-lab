@@ -7,8 +7,8 @@ try{fetch(ep,{method:"POST",body:b,keepalive:true,headers:{"Content-Type":"text/
 send({type:"view"});
 document.addEventListener("click",function(ev){var j=ev.target.closest&&ev.target.closest("a.afd-jump");
 if(j){try{if(typeof window.gtag==="function")window.gtag("event","buy_jump",{link_url:location.origin+location.pathname+j.getAttribute("href")})}catch(e){}return}
-var a=ev.target.closest&&ev.target.closest("a[data-offer]");if(!a)return;
-var o=a.getAttribute("data-offer"),k=a.getAttribute("data-kind");
+var a=ev.target.closest&&ev.target.closest("a[href]");if(!a)return;var w=a.closest("[data-offer]");if(!w)return;
+var o=w.getAttribute("data-offer"),k=w.getAttribute("data-kind");
 var pe=a.closest("[data-place]"),pl=pe?pe.getAttribute("data-place"):"body",te=a.closest("[data-target]"),tg=te?te.getAttribute("data-target"):"";
 var dh="";try{dh=decodeURIComponent(decodeURIComponent(a.href))}catch(e){dh=a.href}
 var rk=/rakuten/.test(dh)&&(/rakuten=y/.test(a.href)||/rakuten\.co\.jp/.test(dh));if(rk&&!tg)tg=/item\.rakuten\.co\.jp/.test(dh)?"product":/search\.rakuten\.co\.jp/.test(dh)?"search":"store";
@@ -21,7 +21,7 @@ if(el.tagName==="TR"){var c=el.cells;for(var i=c.length-1;i>1;i--)el.deleteCell(
 function g1(n,k,p){try{var key="afd_e:"+n+":"+location.pathname+":"+k;if(sessionStorage.getItem(key))return;sessionStorage.setItem(key,"1");
 if(typeof window.gtag==="function")window.gtag("event",n,p)}catch(e){}}
 document.addEventListener("click",function(ev){if(!ev.isTrusted||!/\/a\//.test(location.pathname))return;
-var a=ev.target.closest&&ev.target.closest("a[href]");if(!a||a.hasAttribute("data-offer"))return;
+var a=ev.target.closest&&ev.target.closest("a[href]");if(!a||a.closest("[data-offer]"))return;
 try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;var m=u.pathname.match(/\/tools\/([a-z0-9-]+)\/?$/);
 if(m)g1("tool_nav",m[1],{tool_id:m[1],transport_type:"beacon"})}catch(e){}},true);
 var T=document.querySelector(".tool");if(T){var O=T.querySelector("#out,#psim-out"),s0=null,tm=0,
@@ -30,7 +30,7 @@ var st=function(){return[O.getAttribute("data-valid")==="1",O.textContent]};
 var f=function(ev){if(!ev.isTrusted||!O)return;if(s0===null)s0=st();clearTimeout(tm);tm=setTimeout(function(){
 var s=st();if(s[0]&&(!s0[0]||s[1]!==s0[1]))g1("calc_use",tid,{tool_id:tid});s0=null},700)};
 ["input","change","click"].forEach(function(t){T.addEventListener(t,f,true)})}
-if("IntersectionObserver" in window){var els=[].slice.call(document.querySelectorAll('a[data-offer][data-kind="affiliate"]')),tv=[];
+if("IntersectionObserver" in window){var els=[].slice.call(document.querySelectorAll('[data-offer][data-kind="affiliate"]')),tv=[];
 var vis=function(a){var r=a.getBoundingClientRect(),w=window.innerWidth||document.documentElement.clientWidth,h=window.innerHeight||document.documentElement.clientHeight;
 if(r.width<=0||r.height<=0)return false;var iw=Math.min(r.right,w)-Math.max(r.left,0),ih=Math.min(r.bottom,h)-Math.max(r.top,0);
 if(iw<=0||ih<=0||iw*ih<0.5*r.width*r.height)return false;var t=document.elementFromPoint(Math.max(0,r.left)+iw/2,Math.max(0,r.top)+ih/2);
