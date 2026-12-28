@@ -1013,18 +1013,105 @@
     "gptoss-config"
    ],
    "url_path": "a/radeon-rx-9000-local-llm-rocm-vulkan/"
+  },
+  "aipc-010": {
+   "cited": [
+    "kquants-pr",
+    "hf-gguf",
+    "llamacpp-quant",
+    "hf-gguf",
+    "qwen3-8b-gguf",
+    "qwen3-14b-gguf",
+    "qwen3-32b-gguf",
+    "llamacpp-quant",
+    "qwen3-8b-gguf",
+    "qwen3-14b-gguf",
+    "qwen3-32b-gguf",
+    "llamacpp-quant",
+    "llamacpp-quant-cpp",
+    "qwen3-8b-gguf",
+    "qwen3-14b-gguf",
+    "qwen3-32b-gguf",
+    "kquants-pr",
+    "kquants-pr",
+    "llamacpp-server",
+    "qwen3-14b-gguf",
+    "llamacpp-server",
+    "qwen3-8b-config",
+    "qwen3-14b-config",
+    "qwen3-32b-config",
+    "qwen3-8b-gguf",
+    "qwen3-14b-gguf",
+    "qwen3-32b-gguf",
+    "llamacpp-quant",
+    "nv-compare",
+    "amd-9070-ir",
+    "llamacpp-server",
+    "llamacpp-quant",
+    "llamacpp-quant",
+    "nv-compare"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "nv-rtx5060-family",
+     "NONE"
+    ],
+    [
+     "nv-rtx5070-family",
+     "NONE"
+    ],
+    [
+     "nv-rtx5080",
+     "NONE"
+    ],
+    [
+     "amd-rx9070xt",
+     "NONE"
+    ],
+    [
+     "nv-rtx5090",
+     "NONE"
+    ],
+    [
+     "mdl-geforce-pc",
+     "APPROVED"
+    ],
+    [
+     "mdl-radeon-pc",
+     "APPROVED"
+    ]
+   ],
+   "path": "a/gguf-quantization-q4-q5-q8-size/index.html",
+   "sources": [
+    "llamacpp-quant",
+    "llamacpp-quant-cpp",
+    "kquants-pr",
+    "hf-gguf",
+    "llamacpp-server",
+    "qwen3-8b-gguf",
+    "qwen3-14b-gguf",
+    "qwen3-32b-gguf",
+    "qwen3-8b-config",
+    "qwen3-14b-config",
+    "qwen3-32b-config",
+    "nv-compare",
+    "amd-9070-ir"
+   ],
+   "url_path": "a/gguf-quantization-q4-q5-q8-size/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/aipc-lab",
- "build_id": "0ff87e0d2d74ddbb",
+ "build_id": "757596ffb4cdc20a",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "24e3acf3320e0f9e1917a18240a927675952e0afc9d41866a0cb2c074b20fcc0",
   "a/context-length-kv-cache-memory/index.html": "668600ed0e5c54b21c933203492094c1f4f6e35fb758d34af25ae33913195e10",
-  "a/gpu-power-psu-wattage-local-llm/index.html": "13133e3f7fab8052374cb1c897a8b6b714ad55b0807c31b728e174c6c4388b40",
-  "a/gpu-vram-16gb-comparison/index.html": "8d6a332edbbfa299b5fd42e8bcece0a1cf2416cb3c1349eaac66af6c55f53b5e",
-  "a/local-llm-memory-guide/index.html": "c19d81612a512db3d71de6cf45144c363bd40a63a10d13fd818d517489bf2bf3",
+  "a/gguf-quantization-q4-q5-q8-size/index.html": "6317e1bff3bc82ef7780a2474bac3606bfb3d507f5da3b42c733d460c3adc0e8",
+  "a/gpu-power-psu-wattage-local-llm/index.html": "2cbf4a4ab799669251eec9ac43b33e5a6cf26d582d9e601aa301c1dc900f090e",
+  "a/gpu-vram-16gb-comparison/index.html": "99ff51893d005cbb0f9af5844cb3ba82c1fc28fd79e9bf827fbc74b20f534335",
+  "a/local-llm-memory-guide/index.html": "8d42aec730b7f5f67421a818409c20a321cd74f08e94de94aa8af2b87095f469",
   "a/mac-unified-memory-llm-sizing/index.html": "b9cb7047cc74c047656238a8833e6e3fe01c543c8c1c164b3e1ebc59aeebaab4",
   "a/ollama-lmstudio-llamacpp-gpu-support/index.html": "90e3eab774cf0dbe5bb2f760cf19f59a42600a222644c2f9bb95f0d6693a0d70",
   "a/radeon-rx-9000-local-llm-rocm-vulkan/index.html": "e51940be9a5894397c38aa0a9ac85948c8e5ee2d525cd4642a7eb1ab196bfd27",
@@ -1036,11 +1123,11 @@
   "assets/style.css": "45f0a24744fe087ccee0333f2a08b584b70ab6ad3d41b4c449f21020a81e4b69",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/vram-calculator.js": "489d50237ed326a78ddd95f9b85a04e0dc3118ed11d6a59c626f11cdc0ebf2c0",
-  "changelog/index.html": "5c3ccbbca422d42a9693fa28a3b99c0ce5b732fa7d2c0cfcbf129aa2c80fd782",
-  "index.html": "b45bb5dbc8aa00711c7fd9b2764fd96ace79963f238f0c817a260364bdbfdb97",
+  "changelog/index.html": "c971f1bc801d8775b202e92bb837571e263995c46af93909f78a4b69982403ba",
+  "index.html": "1ee96757778dc798bffc1d592c3f34f00cda2c07701de8b0f318565b40fd577e",
   "privacy/index.html": "940e7f46d0174858e812413eddc83524757596101c7a705324e915b8eb67e66e",
   "robots.txt": "130f95412b2e14051bbe7dd7f80573a92751a560c4af36d10cd8582e72acf47b",
-  "sitemap.xml": "0d3eb3241b6c76361d0c778466c5be95dfdee486a69dfa1a23c31bab1d9b6822",
+  "sitemap.xml": "3a1ce7b7a158bf2cd1dbc1cdaf78a35ef8456cb00b240182a82836937beb8980",
   "tools/vram-calculator/index.html": "32ebf9a3239e9fee0800a7e4e90f069ec55b63b9fab80c22f7748b2423a25ece"
  },
  "prices": null,
